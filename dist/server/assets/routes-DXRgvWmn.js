@@ -45,11 +45,6 @@ function SmoothScroll({ children }) {
 }
 //#endregion
 //#region src/components/museum/Cursor.tsx
-/**
-* High-performance cursor: inner dot + outer ring, magnetic hover,
-* velocity-based stretch, soft glow over interactive elements.
-* Driven by a single rAF via gsap.quickTo — no React state per frame.
-*/
 function Cursor() {
 	const dot = useRef(null);
 	const ring = useRef(null);

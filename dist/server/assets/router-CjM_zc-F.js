@@ -126,33 +126,40 @@ function RootComponent() {
 }
 //#endregion
 //#region src/routes/index.tsx
-var $$splitComponentImporter = () => import("./routes-D6372nXm.js");
-var TITLE = "Vault — A Digital Museum of Quiet Objects";
+var $$splitComponentImporter = () => import("./routes-DXRgvWmn.js");
+var TITLE = "Vault";
 var DESC = "Three halls, one continuous descent. A scroll-driven digital exhibition of singular artifacts, built as a cinematic motion experience.";
 var Route$1 = createFileRoute("/")({
-	head: () => ({ meta: [
-		{ title: TITLE },
-		{
-			name: "description",
-			content: DESC
-		},
-		{
-			property: "og:title",
-			content: TITLE
-		},
-		{
-			property: "og:description",
-			content: DESC
-		},
-		{
-			property: "og:type",
-			content: "website"
-		},
-		{
-			name: "twitter:card",
-			content: "summary_large_image"
-		}
-	] }),
+	head: () => ({
+		meta: [
+			{ title: TITLE },
+			{
+				name: "description",
+				content: DESC
+			},
+			{
+				property: "og:title",
+				content: TITLE
+			},
+			{
+				property: "og:description",
+				content: DESC
+			},
+			{
+				property: "og:type",
+				content: "website"
+			},
+			{
+				name: "twitter:card",
+				content: "summary_large_image"
+			}
+		],
+		links: [{
+			rel: "icon",
+			type: "image/png",
+			href: "/favicon.png"
+		}]
+	}),
 	component: lazyRouteComponent($$splitComponentImporter, "component")
 });
 //#endregion
