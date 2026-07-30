@@ -1,8 +1,6 @@
 {
-  "framework": "vite",
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist/client",
   "builds": [
     { "src": "dist/server/server.js", "use": "@vercel/node" },
     { "src": "dist/client/**", "use": "@vercel/static" }
