@@ -1,0 +1,152 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * VAULT — digital museum design system.
+ * Restrained dark palette: ink black, bone, warm ochre accent.
+ * All colors in oklch. Never hardcode colors in components.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-halo: var(--halo);
+  --color-bone: var(--bone);
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.25rem;
+  --background: oklch(0.145 0.008 285);
+  --foreground: oklch(0.94 0.008 85);
+  --card: oklch(0.185 0.008 285);
+  --card-foreground: oklch(0.94 0.008 85);
+  --popover: oklch(0.185 0.008 285);
+  --popover-foreground: oklch(0.94 0.008 85);
+  --primary: oklch(0.79 0.115 74);
+  --primary-foreground: oklch(0.16 0.01 285);
+  --secondary: oklch(0.24 0.008 285);
+  --secondary-foreground: oklch(0.94 0.008 85);
+  --muted: oklch(0.24 0.008 285);
+  --muted-foreground: oklch(0.66 0.012 85);
+  --accent: oklch(0.66 0.09 200);
+  --accent-foreground: oklch(0.16 0.01 285);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0.003 248);
+  --border: oklch(0.94 0.008 85 / 12%);
+  --input: oklch(0.94 0.008 85 / 16%);
+  --ring: oklch(0.79 0.115 74 / 60%);
+  --bone: oklch(0.94 0.008 85);
+  --halo: oklch(0.79 0.115 74 / 22%);
+
+  --gradient-artifact: conic-gradient(
+    from 210deg,
+    oklch(0.82 0.11 74 / 0.9),
+    oklch(0.55 0.06 250 / 0.75),
+    oklch(0.9 0.05 85 / 0.95),
+    oklch(0.42 0.05 285 / 0.8),
+    oklch(0.82 0.11 74 / 0.9)
+  );
+  --gradient-veil: linear-gradient(
+    to bottom,
+    oklch(0.145 0.008 285 / 0),
+    oklch(0.145 0.008 285 / 0.85)
+  );
+  --shadow-halo: 0 0 120px -20px var(--halo);
+  --shadow-plinth: 0 40px 90px -40px oklch(0 0 0 / 0.9);
+  --ease-museum: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+@utility glass {
+  background: color-mix(in oklab, var(--card) 55%, transparent);
+  backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--border);
+}
+
+@utility artifact-surface {
+  background: var(--gradient-artifact);
+  box-shadow: var(--shadow-halo), var(--shadow-plinth);
+}
+
+@utility grain-layer {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
