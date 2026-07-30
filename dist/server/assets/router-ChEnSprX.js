@@ -126,7 +126,7 @@ function RootComponent() {
 }
 //#endregion
 //#region src/routes/index.tsx
-var $$splitComponentImporter = () => import("./routes-DXRgvWmn.js");
+var $$splitComponentImporter = () => import("./routes-CqvodFGu.js");
 var TITLE = "Vault";
 var DESC = "Three halls, one continuous descent. A scroll-driven digital exhibition of singular artifacts, built as a cinematic motion experience.";
 var Route$1 = createFileRoute("/")({

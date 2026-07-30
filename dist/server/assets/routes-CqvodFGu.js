@@ -158,7 +158,6 @@ function Cursor() {
 }
 //#endregion
 //#region src/components/museum/Loader.tsx
-/** Cinematic loader: counter + curtain reveal, resolves once assets are ready. */
 function Loader({ onDone }) {
 	const root = useRef(null);
 	const num = useRef(null);
@@ -275,7 +274,6 @@ var LINKS = [
 		href: "#visit"
 	}
 ];
-/** Glass navigation + minimalist scroll progress indicator. */
 function Nav() {
 	const bar = useRef(null);
 	const [pct, setPct] = useState(0);
@@ -475,11 +473,6 @@ function Hero() {
 //#endregion
 //#region src/components/museum/Fragmentation.tsx
 var GRID = 10;
-/**
-* THE MOMENT — pinned, scrub-driven transformation.
-* The centerpiece monolith shatters into 100 shards, drifts through a
-* weightless dispersal, then reassembles into the Hall II plate.
-*/
 function Fragmentation() {
 	const root = useRef(null);
 	const shards = useMemo(() => Array.from({ length: GRID * GRID }, (_, i) => ({
@@ -636,7 +629,6 @@ function Fragmentation() {
 }
 //#endregion
 //#region src/components/museum/useReveal.ts
-/** Staggered reveal for text lines / children marked with [data-reveal]. */
 function useReveal(deps = []) {
 	const ref = useRef(null);
 	useEffect(() => {
