@@ -1,40 +1,59 @@
+# Museum of Tomorrow
 
+A cinematic, scroll-driven digital exhibition experience built with React, TanStack Router/Start, Vite, and Tailwind CSS. The experience guides visitors through immersive exhibit halls with motion, atmosphere, and a polished interactive narrative.
 
-## Preview :
-<img width="1902" height="920" alt="image" src="https://github.com/user-attachments/assets/2915866b-6c7a-499a-853f-bf3b13bf690f" />
+## Overview
 
+This project reimagines a museum visit as a fluid, story-led web experience. It combines immersive visuals, animated transitions, and a custom cursor and loading system to create the feeling of moving through a contemporary exhibition space.
+
+## Highlights
+
+- Scroll-based storytelling with layered exhibit sections
+- Motion-rich transitions and reveal effects
+- Custom cursor and loading experience
+- Responsive, modern UI with reusable design primitives
+- Lightweight server-rendered setup using TanStack Start
+
+## Tech Stack
+
+- React 19
+- TanStack Router and TanStack Start
+- TypeScript
+- Vite
+- Tailwind CSS
+- GSAP, Lenis, and custom UI components
+
+## Project Structure
+
+- src/routes — route definitions and page-level metadata
+- src/components/museum — immersive exhibit and motion components
+- src/components/ui — reusable UI primitives
+- api — server-side API entry points
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open http://localhost:3000 in your browser.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Available Scripts
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- npm run dev — start the local development server
+- npm run build — create a production build
+- npm run preview — preview the production build locally
+- npm run lint — run ESLint
+- npm run format — format the project with Prettier
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app is set up for modern frontend deployment and works well with Vercel or similar platforms that support Vite and TanStack Start builds.
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is intended for personal or portfolio use unless otherwise stated.

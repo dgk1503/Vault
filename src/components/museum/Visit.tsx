@@ -63,7 +63,15 @@ export function Visit() {
 
       <footer className="mx-auto mt-24 flex w-full max-w-[1180px] items-center justify-between border-t border-border pt-6">
         <span className="eyebrow">Vault — Digital Museum</span>
-        <span className="eyebrow">© MMXXVI</span>
+        <a
+          href="https://github.com/dgk1503"
+          target="_blank"
+          rel="noreferrer"
+          className="eyebrow text-bone/80 transition-colors duration-300 hover:text-primary"
+        >
+          created with love by{" "}
+          <span className="text-primary cursor-none">dgk</span>
+        </a>
       </footer>
     </section>
   );
