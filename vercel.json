@@ -9,8 +9,10 @@
   ],
   "routes": [
     { "handle": "filesystem" },
-    { "src": "^/dist/client/(.*)$", "dest": "/dist/client/$1" },
-    { "src": "^/favicon.png$", "dest": "/dist/client/favicon.png" },
+    {
+      "src": "^/(assets/.*|favicon\.png|robots\.txt|.*\\.(js|css|map|png|svg|ico|json))$",
+      "dest": "/dist/client/$1"
+    },
     { "src": "^/(.*)$", "dest": "/dist/server/server.js" }
   ]
 }
