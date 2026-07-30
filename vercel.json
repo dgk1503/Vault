@@ -7,5 +7,10 @@
     { "src": "dist/server/server.js", "use": "@vercel/node" },
     { "src": "dist/client/**", "use": "@vercel/static" }
   ],
-  "routes": [{ "src": "/(.*)", "dest": "/dist/server/server.js" }]
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "^/dist/client/(.*)$", "dest": "/dist/client/$1" },
+    { "src": "^/favicon.png$", "dest": "/dist/client/favicon.png" },
+    { "src": "^/(.*)$", "dest": "/dist/server/server.js" }
+  ]
 }
