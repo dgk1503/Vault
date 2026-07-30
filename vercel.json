@@ -1,0 +1,16 @@
+{
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "builds": [
+    { "src": "dist/server/server.js", "use": "@vercel/edge" },
+    { "src": "dist/client/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    {
+      "src": "^/(assets/.*|favicon\.png|robots\.txt|.*\\.(js|css|map|png|svg|ico|json))$",
+      "dest": "/dist/client/$1"
+    },
+    { "src": "^/(.*)$", "dest": "/dist/server/server.js" }
+  ]
+}
