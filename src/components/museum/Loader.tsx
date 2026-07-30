@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { setupGsap, prefersReducedMotion } from "../../lib/anim";
 
-/** Cinematic loader: counter + curtain reveal, resolves once assets are ready. */
 export function Loader({ onDone }: { onDone: () => void }) {
   const root = useRef<HTMLDivElement>(null);
   const num = useRef<HTMLSpanElement>(null);

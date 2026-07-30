@@ -1,13 +1,8 @@
 import { useEffect, useMemo, useRef } from "react";
 import { setupGsap, prefersReducedMotion } from "../../lib/anim";
 
-const GRID = 10; // 10 x 10 shards
+const GRID = 10;
 
-/**
- * THE MOMENT — pinned, scrub-driven transformation.
- * The centerpiece monolith shatters into 100 shards, drifts through a
- * weightless dispersal, then reassembles into the Hall II plate.
- */
 export function Fragmentation() {
   const root = useRef<HTMLDivElement>(null);
 

@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { setupGsap, prefersReducedMotion } from "../../lib/anim";
 
-/** Staggered reveal for text lines / children marked with [data-reveal]. */
 export function useReveal<T extends HTMLElement>(deps: unknown[] = []) {
   const ref = useRef<T>(null);
 
@@ -27,7 +26,6 @@ export function useReveal<T extends HTMLElement>(deps: unknown[] = []) {
       });
     }, ref);
     return () => ctx.revert();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
 
   return ref;

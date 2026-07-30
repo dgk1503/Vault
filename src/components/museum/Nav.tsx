@@ -8,7 +8,6 @@ const LINKS = [
   { label: "Visit", href: "#visit" },
 ];
 
-/** Glass navigation + minimalist scroll progress indicator. */
 export function Nav() {
   const bar = useRef<HTMLDivElement>(null);
   const [pct, setPct] = useState(0);
