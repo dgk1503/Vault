@@ -78,7 +78,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { charSet: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         { name: "author", content: "Vault" },
-        { name: "theme-color", content: "#0b0b0d" },
+        { name: "theme-color", content: "#0d0d10" },
       ],
       links: [
         { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -89,7 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           rel: "stylesheet",
-          href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&display=swap",
+          href: "https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@300;400;500;600&display=swap",
         },
         { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       ],
