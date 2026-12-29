@@ -26,9 +26,17 @@ export function Loader({
       return;
     }
 
+    let exitTl: gsap.core.Timeline | undefined;
     const finish = () => {
+      const targets = [
+        num.current,
+        bar.current,
+        meta.current,
+        caption.current,
+      ].filter((el): el is HTMLElement => el !== null);
+      if (!root.current || !targets.length) return;
       onReveal?.();
-      gsap
+      exitTl = gsap
         .timeline({
           defaults: { ease: "expo.inOut" },
           onComplete: () => {
@@ -36,7 +44,7 @@ export function Loader({
             onDone();
           },
         })
-        .to([num.current, bar.current, meta.current, caption.current], {
+        .to(targets, {
           opacity: 0,
           y: -18,
           duration: 0.55,
@@ -60,6 +68,7 @@ export function Loader({
 
     return () => {
       tl.kill();
+      exitTl?.kill();
     };
   }, [onDone, onReveal]);
 

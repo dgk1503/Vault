@@ -46,10 +46,10 @@ function CenterpieceSpecimen() {
             return (
               <line
                 key={deg}
-                x1={180 + Math.cos(rad) * r1}
-                y1={180 + Math.sin(rad) * r1}
-                x2={180 + Math.cos(rad) * r2}
-                y2={180 + Math.sin(rad) * r2}
+                x1={(180 + Math.cos(rad) * r1).toFixed(2)}
+                y1={(180 + Math.sin(rad) * r1).toFixed(2)}
+                x2={(180 + Math.cos(rad) * r2).toFixed(2)}
+                y2={(180 + Math.sin(rad) * r2).toFixed(2)}
                 stroke={major ? "var(--primary)" : "currentColor"}
                 strokeOpacity={major ? 0.72 : 0.25}
                 strokeWidth={major ? 1.1 : 0.75}
